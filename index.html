@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COGIP, association de robotique mobile</title>
+  <meta name="description" content="La COGIP est une association loi 1901 de robotique mobile. Nous concevons des robots open source, participons à la Coupe de France de Robotique et animons des ateliers de découverte.">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/logo.webp" alt="Logo COGIP"></a>
+    <nav>
+      <ul>
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#actions">Actions</a></li>
+        <li><a href="#projet">Projet 2027</a></li>
+        <li><a href="#outils">Outils</a></li>
+        <li><a href="#association">L'association</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Concevoir des robots, partager le savoir.</h1>
+      <p>La COGIP est une association loi 1901 de robotique mobile, née en 2016 de la rencontre de passionnés. Nous concevons des robots autonomes dans un esprit de progrès, de challenge et surtout de partage.</p>
+      <a class="btn" href="#mission">Notre mission</a>
+      <a class="btn ghost" href="https://github.com/cogip">Nos sources</a>
+    </div>
+    <img src="img/robot.webp" alt="Rendu 3D du robot de la COGIP">
+  </div>
+</section>
+
+<section id="mission" class="alt">
+  <div class="wrap">
+    <h2>Notre mission</h2>
+    <p class="lead">Rendre la robotique accessible au plus grand nombre.</p>
+    <div class="mission">
+      La COGIP a pour objet de promouvoir la robotique et les sciences techniques auprès de tous les publics. Pour cela, l'association conçoit et construit des robots mobiles autonomes, publie librement l'ensemble de ses travaux (logiciels, électronique, mécanique), anime des présentations et ateliers de découverte dans les écoles et lors d'événements publics, et participe chaque année à la Coupe de France de Robotique.
+    </div>
+    <p>Le nom de l'association est un clin d'œil à l'émission humoristique <em>Message à caractère informatif</em>, basée sur le détournement de vieux films d'entreprise des années 1980. Il résume bien notre état d'esprit : sérieux sur la technique, convivial et ludique dans la manière de la transmettre.</p>
+  </div>
+</section>
+
+<section id="actions">
+  <div class="wrap">
+    <h2>Nos programmes et actions</h2>
+    <p class="lead">Trois engagements guident nos activités.</p>
+    <div class="grid c3">
+      <article class="card">
+        <img src="img/electronique.webp" alt="Cartes électroniques conçues par l'association">
+        <h3>Partager</h3>
+        <p>Tous nos codes sources et schémas électroniques sont publiés en open source. Les plans mécaniques sont disponibles sur demande. Nous contribuons aussi aux projets libres que nous utilisons, comme le système d'exploitation RIOT.</p>
+      </article>
+      <article class="card">
+        <img src="img/mecanique.webp" alt="Conception mécanique du robot">
+        <h3>Animer</h3>
+        <p>Nous présentons nos robots dans des écoles et lors d'événements publics afin de faire découvrir la robotique, l'électronique et la programmation aux jeunes comme aux adultes.</p>
+      </article>
+      <article class="card">
+        <img src="img/robot.webp" alt="Robot de la COGIP" style="object-fit: contain; background: #3a3d44;">
+        <h3>Challenger</h3>
+        <p>Nous participons à la Coupe de France de Robotique, organisée par l'association Planète Sciences. En 2027, elle aura lieu en mai à La Roche-sur-Yon (85).</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projet" class="alt">
+  <div class="wrap">
+    <h2>Projet scientifique et technique</h2>
+    <p class="lead">En catégorie Legends, nous voulons aller plus loin dans le partage de connaissances et de retours d'expérience.</p>
+    <p>Chaque année, nous innovons sur des sujets techniques structurants afin de fiabiliser nos robots et de contribuer à l'open source. Notre architecture modulaire, historiquement basée sur un bus CAN FD et en transition vers l'Ethernet, en est un exemple.</p>
+    <ul class="timeline">
+      <li><span class="year">2025</span><span>Évitement d'obstacles et optimisation en C++, avec un algorithme de Dijkstra pour gérer les obstacles statiques et dynamiques.</span></li>
+      <li><span class="year">2026</span><span>Évolution du contrôle moteur (PID avec feedforward, Pure Pursuit) et outils d'auto-calibration des PID et de l'odométrie.</span></li>
+      <li><span class="year">2027</span><span>Refonte matérielle majeure : passage aux microcontrôleurs STM32H5, migration du bus CAN vers l'Ethernet, refonte de la balise et de l'électronique des PAMI.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="outils">
+  <div class="wrap">
+    <h2>Nos outils libres</h2>
+    <p class="lead">Développés pour nos robots, réutilisables par toutes les équipes.</p>
+
+    <div class="tool">
+      <img src="img/monitor.webp" alt="Capture du simulateur COGIP Monitor">
+      <div>
+        <h3>COGIP Monitor</h3>
+        <ul>
+          <li>Visualisation 3D temps réel de la table de jeu, du robot et du chemin planifié</li>
+          <li>Simulation d'un LiDAR virtuel 360° pour tester l'évitement sans matériel</li>
+          <li>Ajout et déplacement d'obstacles par glisser-déposer</li>
+          <li>Contrôle manuel du robot et des PAMI dans la vue 3D</li>
+          <li>Caméra virtuelle pour tester la détection d'éléments de jeu</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tool">
+      <img src="img/odometrie.webp" alt="Résultat de l'outil de calibration d'odométrie">
+      <div>
+        <h3>Calibration de l'odométrie</h3>
+        <p>L'outil pilote le robot selon des séquences prédéfinies (lignes droites, rotations), enregistre les données d'odométrie, calcule les écarts avec la position réelle et ajuste automatiquement le diamètre des roues et l'entraxe. Des graphiques aident à diagnostiquer glissements, jeux mécaniques ou défauts d'alignement.</p>
+      </div>
+    </div>
+
+    <div class="tool">
+      <img src="img/pid.webp" alt="Courbes de réglage des correcteurs PID">
+      <div>
+        <h3>Calibration des correcteurs PID</h3>
+        <p>Connecté au firmware via SocketIO, cet outil Python affiche les mesures en temps réel et permet d'ajuster dynamiquement les paramètres P, I, D et les limites des boucles de position et de vitesse.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Open source et communauté</h2>
+    <div class="grid c2">
+      <div class="card">
+        <h3>Nos ressources</h3>
+        <p>Codes sources : <a href="https://github.com/cogip">github.com/cogip</a><br>
+        Schémas électroniques : <a href="https://cadlab.io/cogip">cadlab.io/cogip</a></p>
+      </div>
+      <div class="card">
+        <h3>Événements</h3>
+        <p>Nous avons présenté nos travaux au RIOT Summit (septembre 2026, Grenoble) et renouvellerons ces interventions en 2027. La COGIP reste disponible pour échanger avec toutes les équipes sur tout sujet : cela fait partie de notre ADN.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="association">
+  <div class="wrap">
+    <h2>L'association</h2>
+    <p class="lead">Informations officielles.</p>
+    <dl class="identity">
+      <dt>Dénomination</dt>
+      <dd>COGIP</dd>
+      <dt>Forme juridique</dt>
+      <dd>Association loi 1901 à but non lucratif</dd>
+      <dt>Numéro RNA</dt>
+      <dd>W351006375</dd>
+      <dt>Numéro SIREN</dt>
+      <dd>910 369 206</dd>
+      <dt>Siège social</dt>
+      <dd>2 Lieu-dit La Rivière, 35140 Saint-Hilaire-des-Landes, France</dd>
+      <dt>Date de déclaration</dt>
+      <dd>8 février 2022 (équipe active depuis 2016)</dd>
+      <dt>Objet social</dt>
+      <dd>Conception de robots mobiles, participation à la Coupe de France de Robotique et animation de présentations dans les écoles et événements publics</dd>
+      <dt>Site officiel</dt>
+      <dd>cogip35.fr</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lead">Une question, une demande d'atelier, un partenariat ?</p>
+    <p>Écrivez-nous : <a class="mail" href="#contact" data-m="moc.liamg@53pigoc">cogip35 [at] gmail [point] com</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 COGIP, association loi 1901</span>
+    <span><a href="mentions-legales.html">Mentions légales</a></span>
+  </div>
+</footer>
+
+<script src="mail.js"></script>
+</body>
+</html>
