@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projet 2027, COGIP</title>
+  <meta name="description" content="Projet scientifique et technique 2027 de la COGIP et outils libres de simulation et de calibration pour robots mobiles.">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo.webp" alt="Logo COGIP, retour à l'accueil"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="association.html">L'association</a></li>
+        <li><a href="actions.html">Nos actions</a></li>
+        <li><a href="projet.html" class="active" aria-current="page">Projet 2027</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Projet scientifique et technique</h1>
+    <p>En catégorie Legends, nous voulons aller plus loin dans le partage de connaissances et de retours d'expérience.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Une démarche d'amélioration continue</h2>
+    <p>Chaque année, nous innovons sur des sujets techniques structurants afin de fiabiliser nos robots et de contribuer à l'open source. Notre architecture modulaire, historiquement basée sur un bus CAN FD et en transition vers l'Ethernet, en est un exemple.</p>
+    <ul class="timeline">
+      <li><span class="year">2025</span><span>Évitement d'obstacles et optimisation en C++, avec un algorithme de Dijkstra pour gérer les obstacles statiques et dynamiques.</span></li>
+      <li><span class="year">2026</span><span>Évolution du contrôle moteur (PID avec feedforward, Pure Pursuit) et outils d'auto-calibration des PID et de l'odométrie.</span></li>
+      <li><span class="year">2027</span><span>Refonte matérielle majeure : passage aux microcontrôleurs STM32H5, migration du bus CAN vers l'Ethernet, refonte de la balise et de l'électronique des PAMI.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="outils" class="alt">
+  <div class="wrap">
+    <h2>Nos outils libres</h2>
+    <p class="lead">Développés pour nos robots, réutilisables par toutes les équipes.</p>
+
+    <div class="tool">
+      <img src="img/monitor.webp" alt="Capture du simulateur COGIP Monitor">
+      <div>
+        <h3>COGIP Monitor</h3>
+        <ul>
+          <li>Visualisation 3D temps réel de la table de jeu, du robot et du chemin planifié</li>
+          <li>Simulation d'un LiDAR virtuel 360° pour tester l'évitement sans matériel</li>
+          <li>Ajout et déplacement d'obstacles par glisser-déposer</li>
+          <li>Contrôle manuel du robot et des PAMI dans la vue 3D</li>
+          <li>Caméra virtuelle pour tester la détection d'éléments de jeu</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tool">
+      <img src="img/odometrie.webp" alt="Résultat de l'outil de calibration d'odométrie">
+      <div>
+        <h3>Calibration de l'odométrie</h3>
+        <p>L'outil pilote le robot selon des séquences prédéfinies (lignes droites, rotations), enregistre les données d'odométrie, calcule les écarts avec la position réelle et ajuste automatiquement le diamètre des roues et l'entraxe. Des graphiques aident à diagnostiquer glissements, jeux mécaniques ou défauts d'alignement.</p>
+      </div>
+    </div>
+
+    <div class="tool">
+      <img src="img/pid.webp" alt="Courbes de réglage des correcteurs PID">
+      <div>
+        <h3>Calibration des correcteurs PID</h3>
+        <p>Connecté au firmware via SocketIO, cet outil Python affiche les mesures en temps réel et permet d'ajuster dynamiquement les paramètres P, I, D et les limites des boucles de position et de vitesse.</p>
+      </div>
+    </div>
+
+    <p>Tous ces outils sont disponibles sur <a href="https://github.com/cogip">github.com/cogip</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 COGIP, association loi 1901, RNA W351006375</span>
+    <span><a href="association.html">L'association</a> · <a href="contact.html">Contact</a> · <a href="mentions-legales.html">Mentions légales</a></span>
+  </div>
+</footer>
+
+<script src="mail.js"></script>
+</body>
+</html>
